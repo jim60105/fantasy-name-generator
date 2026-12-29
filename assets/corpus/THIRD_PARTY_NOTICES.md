@@ -1,20 +1,21 @@
 # Third-Party Corpus: Fantasy Name Packs
 
-Source: https://inknomu.com/namegen/fantasy (角色姓名產生器 by 弄墨 Inknomu)
-Retrieved: 2026-09-03 (site last-updated 2026-08-31), one-time static fetch.
+弄墨 Inknomu (<https://inknomu.com/>) compiled the corpus for
+角色姓名產生器（奇幻名字產生器） from public statistics and literature. The bundled copy comes from
+<https://inknomu.com/namegen/fantasy>, retrieved on 2026-09-03 after the
+site update of 2026-08-31.
 
-License: CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/
-Attribution for published/derived content must credit:
+Inknomu licenses the meaning annotations, grouping into packs and editorial
+work under Creative Commons Attribution 4.0 International (CC BY 4.0).
+When publishing or adapting this material, credit 弄墨 Inknomu and include
+the source URL and the license URL <https://creativecommons.org/licenses/by/4.0/>.
+Indicate any changes and retain existing modification notices.
 
-- URL: https://inknomu.com/namegen/fantasy
-- Creator: 弄墨 Inknomu (https://inknomu.com/)
-- Upstream isBasedOn source list: see data/regions/fantasy.json (8 entries, incl.
-  Poetic Edda dvergatal, Tolkien word-formation scholarship, GRRM naming style)
+## Bundled files
 
-Files:
+- The [five packs](packs/) contain 174 surnames and 1,100 given names.
+- The [region configuration](regions/fantasy.json) lists eight upstream sources, including the Poetic Edda’s dwarf catalogue, scholarship on Tolkien’s word formation and George R. R. Martin’s naming style.
+- The [rendering table](translit/fantasy.json) maps 1,261 tokens to Traditional Chinese.
 
-- data/packs/fantasy-{human,elf,dwarf,orc,halfling}.json — 174 surnames, 1,100 given names
-- data/regions/fantasy.json — region config + upstream sources
-- data/translit/fantasy.json — 1,261 token → zh-TW translit pairs
-
-Do NOT re-fetch in CI or build; sync manually and update Retrieved date.
+Use the bundled copy in builds and CI. Never download the corpus during
+generation or builds. Record the retrieval date for any manual update.
