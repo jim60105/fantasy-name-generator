@@ -2,11 +2,11 @@
   "id": "fantasy-dwarf",
   "region": "奇幻",
   "era": "矮人",
-  "label": "奇幻‧矮人",
-  "note": "適用於高奇幻／TRPG 場景的矮人角色命名。部分給名取自公有領域北歐神話文獻，其餘為依同一音韻風格原創構詞。",
-  "corpus_note": "音韻風格模擬北歐（古諾斯語）語感：硬子音（k／g／th／br／gr／st 等子音叢）、短促母音、少雙母音，予人堅硬剛毅之感，呼應矮人「石」「鐵」「鍛造」的文化意象。男性給名中 12 筆直接取自《詩體埃達．女先知的預言》（Völuspá）附錄矮人名錄 dvergatal，此文獻屬公有領域古北歐詩歌，其矮人名清單亦是後世奇幻作品（含《哈比人》）廣泛借用的公共語料庫。本包僅收錄 dvergatal 中「未」被托爾金《哈比人》十三矮人採用的名字（如 Thorin、Dwalin、Balin、Fili、Kili、Dori、Nori、Ori、Oin、Gloin、Bifur、Bofur、Bombur 因高度識別性連結至該受版權角色群，予以排除不收），避免和該著作角色群产生聯想。其餘給名和全部女性給名、氏族姓氏，皆為本包依上述北歐音韻風格自建詞根、後綴原創組合，非沿用任何神話或作品原文人名。矮人神話文獻本身極少記載女性矮人名，故女性給名部分完全為原創風格化構詞，此為資料包信心相對較低之處。",
+  "label": "奇幻・矮人",
+  "note": "適用於高奇幻／TRPG場景的矮人角色命名。部分給名取自公有領域北歐神話文獻，其餘為依同一音韻風格原創構詞。",
+  "corpus_note": "音韻風格模擬北歐（古諾斯語）語感：硬子音（k／g／th／br／gr／st等子音叢）、短促母音、少雙母音，予人堅硬剛毅之感，呼應矮人「石」「鐵」「鍛造」的文化意象。男性給名中12筆直接取自《詩體埃達．女先知的預言》（Völuspá）附錄矮人名錄dvergatal，此文獻屬公有領域古北歐詩歌，其矮人名清單亦是後世奇幻作品（含《哈比人》）廣泛借用的公共語料庫。本包僅收錄dvergatal中「未」被托爾金《哈比人》十三矮人採用的名字（如Thorin、Dwalin、Balin、Fili、Kili、Dori、Nori、Ori、Oin、Gloin、Bifur、Bofur、Bombur因高度識別性連結至該受版權角色群，予以排除不收），避免和該著作角色群产生聯想。其餘給名和全部女性給名、氏族姓氏，皆為本包依上述北歐音韻風格自建詞根、後綴原創組合，非沿用任何神話或作品原文人名。矮人神話文獻本身極少記載女性矮人名，故女性給名部分完全為原創風格化構詞，此為資料包信心相對較低之處。",
   "license": "https://creativecommons.org/licenses/by/4.0/",
-  "license_note": "語料整理自公開統計和文獻，本站的涵義標注、時代分包和編輯著作採 CC BY 4.0 授權，引用請註明出處。",
+  "license_note": "語料整理自公開統計和文獻，本站的涵義標注、時代分包和編輯著作採CC BY 4.0授權，引用請註明出處。",
   "rules": {
     "naming": {
       "note": "矮人採父名制、氏族名雙軌：正式場合稱「本名、氏族名」（氏族名多為家傳鍛造／礦業意象複合詞，世代沿用，類似人類姓氏但更強調工藝傳承而非血緣頭銜）；熟人之間亦可能以「本名、『…之子／之女』」稱呼以示對父輩的敬重。"
@@ -200,67 +200,67 @@
       {
         "g": "Nidi",
         "meaning": "虧月",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
         "g": "Nordri",
         "meaning": "北方",
-        "note": "dvergatal 公有領域矮人名，四方位矮人之一",
+        "note": "dvergatal公有領域矮人名，四方位矮人之一",
         "weight": 6
       },
       {
         "g": "Sudri",
         "meaning": "南方",
-        "note": "dvergatal 公有領域矮人名，四方位矮人之一",
+        "note": "dvergatal公有領域矮人名，四方位矮人之一",
         "weight": 6
       },
       {
         "g": "Austri",
         "meaning": "東方",
-        "note": "dvergatal 公有領域矮人名，四方位矮人之一",
+        "note": "dvergatal公有領域矮人名，四方位矮人之一",
         "weight": 6
       },
       {
         "g": "Vestri",
         "meaning": "西方",
-        "note": "dvergatal 公有領域矮人名，四方位矮人之一",
+        "note": "dvergatal公有領域矮人名，四方位矮人之一",
         "weight": 6
       },
       {
         "g": "Althjof",
         "meaning": "大盜",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
         "g": "Dvalin",
         "meaning": "沉睡者",
-        "note": "dvergatal 公有領域矮人名，亦見於古北歐傳說中著名工匠矮人",
+        "note": "dvergatal公有領域矮人名，亦見於古北歐傳說中著名工匠矮人",
         "weight": 6
       },
       {
         "g": "Nar",
         "meaning": "屍屬／狹窄",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
         "g": "Bivor",
         "meaning": "顫抖者",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
         "g": "Frar",
         "meaning": "迅捷",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
         "g": "Eikinskjaldi",
         "meaning": "橡木盾",
-        "note": "dvergatal 公有領域矮人名",
+        "note": "dvergatal公有領域矮人名",
         "weight": 6
       },
       {
@@ -516,229 +516,229 @@
       {
         "g": "Kharin",
         "meaning": "花崗＋…之子",
-        "note": "原創詞根 Khar（花崗）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Khar（花崗）＋陽性後綴 -in（…之子）",
         "weight": 2
       },
       {
         "g": "Kharir",
         "meaning": "花崗＋…者",
-        "note": "原創詞根 Khar（花崗）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Khar（花崗）＋陽性後綴 -ir（…者）",
         "weight": 3
       },
       {
         "g": "Kharur",
         "meaning": "花崗＋…之族",
-        "note": "原創詞根 Khar（花崗）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Khar（花崗）＋陽性後綴 -ur（…之族）",
         "weight": 4
       },
       {
         "g": "Kharok",
         "meaning": "花崗＋硬朗之稱",
-        "note": "原創詞根 Khar（花崗）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Khar（花崗）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 2
       },
       {
         "g": "Kharar",
         "meaning": "花崗＋堅定者",
-        "note": "原創詞根 Khar（花崗）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Khar（花崗）＋陽性後綴 -ar（堅定者）",
         "weight": 3
       },
       {
         "g": "Torgin",
         "meaning": "岩門＋…之子",
-        "note": "原創詞根 Torg（岩門）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Torg（岩門）＋陽性後綴 -in（…之子）",
         "weight": 4
       },
       {
         "g": "Torgir",
         "meaning": "岩門＋…者",
-        "note": "原創詞根 Torg（岩門）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Torg（岩門）＋陽性後綴 -ir（…者）",
         "weight": 2
       },
       {
         "g": "Torgur",
         "meaning": "岩門＋…之族",
-        "note": "原創詞根 Torg（岩門）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Torg（岩門）＋陽性後綴 -ur（…之族）",
         "weight": 3
       },
       {
         "g": "Torgok",
         "meaning": "岩門＋硬朗之稱",
-        "note": "原創詞根 Torg（岩門）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Torg（岩門）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 4
       },
       {
         "g": "Torgar",
         "meaning": "岩門＋堅定者",
-        "note": "原創詞根 Torg（岩門）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Torg（岩門）＋陽性後綴 -ar（堅定者）",
         "weight": 2
       },
       {
         "g": "Skarnin",
         "meaning": "礦岩＋…之子",
-        "note": "原創詞根 Skarn（礦岩）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Skarn（礦岩）＋陽性後綴 -in（…之子）",
         "weight": 3
       },
       {
         "g": "Skarnir",
         "meaning": "礦岩＋…者",
-        "note": "原創詞根 Skarn（礦岩）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Skarn（礦岩）＋陽性後綴 -ir（…者）",
         "weight": 4
       },
       {
         "g": "Skarnur",
         "meaning": "礦岩＋…之族",
-        "note": "原創詞根 Skarn（礦岩）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Skarn（礦岩）＋陽性後綴 -ur（…之族）",
         "weight": 2
       },
       {
         "g": "Skarnok",
         "meaning": "礦岩＋硬朗之稱",
-        "note": "原創詞根 Skarn（礦岩）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Skarn（礦岩）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 3
       },
       {
         "g": "Skarnar",
         "meaning": "礦岩＋堅定者",
-        "note": "原創詞根 Skarn（礦岩）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Skarn（礦岩）＋陽性後綴 -ar（堅定者）",
         "weight": 4
       },
       {
         "g": "Vrakin",
         "meaning": "碎岩＋…之子",
-        "note": "原創詞根 Vrak（碎岩）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Vrak（碎岩）＋陽性後綴 -in（…之子）",
         "weight": 2
       },
       {
         "g": "Vrakir",
         "meaning": "碎岩＋…者",
-        "note": "原創詞根 Vrak（碎岩）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Vrak（碎岩）＋陽性後綴 -ir（…者）",
         "weight": 3
       },
       {
         "g": "Vrakur",
         "meaning": "碎岩＋…之族",
-        "note": "原創詞根 Vrak（碎岩）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Vrak（碎岩）＋陽性後綴 -ur（…之族）",
         "weight": 4
       },
       {
         "g": "Vrakok",
         "meaning": "碎岩＋硬朗之稱",
-        "note": "原創詞根 Vrak（碎岩）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Vrak（碎岩）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 2
       },
       {
         "g": "Vrakar",
         "meaning": "碎岩＋堅定者",
-        "note": "原創詞根 Vrak（碎岩）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Vrak（碎岩）＋陽性後綴 -ar（堅定者）",
         "weight": 3
       },
       {
         "g": "Brontin",
         "meaning": "雷石＋…之子",
-        "note": "原創詞根 Bront（雷石）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Bront（雷石）＋陽性後綴 -in（…之子）",
         "weight": 4
       },
       {
         "g": "Brontir",
         "meaning": "雷石＋…者",
-        "note": "原創詞根 Bront（雷石）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Bront（雷石）＋陽性後綴 -ir（…者）",
         "weight": 2
       },
       {
         "g": "Brontur",
         "meaning": "雷石＋…之族",
-        "note": "原創詞根 Bront（雷石）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Bront（雷石）＋陽性後綴 -ur（…之族）",
         "weight": 3
       },
       {
         "g": "Brontok",
         "meaning": "雷石＋硬朗之稱",
-        "note": "原創詞根 Bront（雷石）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Bront（雷石）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 4
       },
       {
         "g": "Brontar",
         "meaning": "雷石＋堅定者",
-        "note": "原創詞根 Bront（雷石）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Bront（雷石）＋陽性後綴 -ar（堅定者）",
         "weight": 2
       },
       {
         "g": "Marnin",
         "meaning": "礦坑＋…之子",
-        "note": "原創詞根 Marn（礦坑）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Marn（礦坑）＋陽性後綴 -in（…之子）",
         "weight": 3
       },
       {
         "g": "Marnir",
         "meaning": "礦坑＋…者",
-        "note": "原創詞根 Marn（礦坑）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Marn（礦坑）＋陽性後綴 -ir（…者）",
         "weight": 4
       },
       {
         "g": "Marnur",
         "meaning": "礦坑＋…之族",
-        "note": "原創詞根 Marn（礦坑）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Marn（礦坑）＋陽性後綴 -ur（…之族）",
         "weight": 2
       },
       {
         "g": "Marnok",
         "meaning": "礦坑＋硬朗之稱",
-        "note": "原創詞根 Marn（礦坑）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Marn（礦坑）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 3
       },
       {
         "g": "Marnar",
         "meaning": "礦坑＋堅定者",
-        "note": "原創詞根 Marn（礦坑）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Marn（礦坑）＋陽性後綴 -ar（堅定者）",
         "weight": 4
       },
       {
         "g": "Helkin",
         "meaning": "熔渣＋…之子",
-        "note": "原創詞根 Helk（熔渣）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Helk（熔渣）＋陽性後綴 -in（…之子）",
         "weight": 2
       },
       {
         "g": "Helkir",
         "meaning": "熔渣＋…者",
-        "note": "原創詞根 Helk（熔渣）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Helk（熔渣）＋陽性後綴 -ir（…者）",
         "weight": 3
       },
       {
         "g": "Helkur",
         "meaning": "熔渣＋…之族",
-        "note": "原創詞根 Helk（熔渣）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Helk（熔渣）＋陽性後綴 -ur（…之族）",
         "weight": 4
       },
       {
         "g": "Helkok",
         "meaning": "熔渣＋硬朗之稱",
-        "note": "原創詞根 Helk（熔渣）＋陽性後綴 -ok（硬朗之稱）",
+        "note": "原創詞根Helk（熔渣）＋陽性後綴 -ok（硬朗之稱）",
         "weight": 2
       },
       {
         "g": "Helkar",
         "meaning": "熔渣＋堅定者",
-        "note": "原創詞根 Helk（熔渣）＋陽性後綴 -ar（堅定者）",
+        "note": "原創詞根Helk（熔渣）＋陽性後綴 -ar（堅定者）",
         "weight": 3
       },
       {
         "g": "Stromin",
         "meaning": "熔流＋…之子",
-        "note": "原創詞根 Strom（熔流）＋陽性後綴 -in（…之子）",
+        "note": "原創詞根Strom（熔流）＋陽性後綴 -in（…之子）",
         "weight": 4
       },
       {
         "g": "Stromir",
         "meaning": "熔流＋…者",
-        "note": "原創詞根 Strom（熔流）＋陽性後綴 -ir（…者）",
+        "note": "原創詞根Strom（熔流）＋陽性後綴 -ir（…者）",
         "weight": 2
       },
       {
         "g": "Stromur",
         "meaning": "熔流＋…之族",
-        "note": "原創詞根 Strom（熔流）＋陽性後綴 -ur（…之族）",
+        "note": "原創詞根Strom（熔流）＋陽性後綴 -ur（…之族）",
         "weight": 3
       }
     ],
@@ -1056,229 +1056,229 @@
       {
         "g": "Khardis",
         "meaning": "花崗＋…之女神",
-        "note": "原創詞根 Khar（花崗）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Khar（花崗）＋陰性後綴 -dis（…之女神）",
         "weight": 2
       },
       {
         "g": "Kharhild",
         "meaning": "花崗＋…之戰婦",
-        "note": "原創詞根 Khar（花崗）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Khar（花崗）＋陰性後綴 -hild（…之戰婦）",
         "weight": 3
       },
       {
         "g": "Kharveig",
         "meaning": "花崗＋…之力",
-        "note": "原創詞根 Khar（花崗）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Khar（花崗）＋陰性後綴 -veig（…之力）",
         "weight": 4
       },
       {
         "g": "Kharrun",
         "meaning": "花崗＋…之秘紋",
-        "note": "原創詞根 Khar（花崗）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Khar（花崗）＋陰性後綴 -run（…之秘紋）",
         "weight": 2
       },
       {
         "g": "Khargerd",
         "meaning": "花崗＋…之守護",
-        "note": "原創詞根 Khar（花崗）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Khar（花崗）＋陰性後綴 -gerd（…之守護）",
         "weight": 3
       },
       {
         "g": "Torgdis",
         "meaning": "岩門＋…之女神",
-        "note": "原創詞根 Torg（岩門）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Torg（岩門）＋陰性後綴 -dis（…之女神）",
         "weight": 4
       },
       {
         "g": "Torghild",
         "meaning": "岩門＋…之戰婦",
-        "note": "原創詞根 Torg（岩門）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Torg（岩門）＋陰性後綴 -hild（…之戰婦）",
         "weight": 2
       },
       {
         "g": "Torgveig",
         "meaning": "岩門＋…之力",
-        "note": "原創詞根 Torg（岩門）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Torg（岩門）＋陰性後綴 -veig（…之力）",
         "weight": 3
       },
       {
         "g": "Torgrun",
         "meaning": "岩門＋…之秘紋",
-        "note": "原創詞根 Torg（岩門）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Torg（岩門）＋陰性後綴 -run（…之秘紋）",
         "weight": 4
       },
       {
         "g": "Torggerd",
         "meaning": "岩門＋…之守護",
-        "note": "原創詞根 Torg（岩門）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Torg（岩門）＋陰性後綴 -gerd（…之守護）",
         "weight": 2
       },
       {
         "g": "Skarndis",
         "meaning": "礦岩＋…之女神",
-        "note": "原創詞根 Skarn（礦岩）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Skarn（礦岩）＋陰性後綴 -dis（…之女神）",
         "weight": 3
       },
       {
         "g": "Skarnhild",
         "meaning": "礦岩＋…之戰婦",
-        "note": "原創詞根 Skarn（礦岩）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Skarn（礦岩）＋陰性後綴 -hild（…之戰婦）",
         "weight": 4
       },
       {
         "g": "Skarnveig",
         "meaning": "礦岩＋…之力",
-        "note": "原創詞根 Skarn（礦岩）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Skarn（礦岩）＋陰性後綴 -veig（…之力）",
         "weight": 2
       },
       {
         "g": "Skarnrun",
         "meaning": "礦岩＋…之秘紋",
-        "note": "原創詞根 Skarn（礦岩）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Skarn（礦岩）＋陰性後綴 -run（…之秘紋）",
         "weight": 3
       },
       {
         "g": "Skarngerd",
         "meaning": "礦岩＋…之守護",
-        "note": "原創詞根 Skarn（礦岩）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Skarn（礦岩）＋陰性後綴 -gerd（…之守護）",
         "weight": 4
       },
       {
         "g": "Vrakdis",
         "meaning": "碎岩＋…之女神",
-        "note": "原創詞根 Vrak（碎岩）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Vrak（碎岩）＋陰性後綴 -dis（…之女神）",
         "weight": 2
       },
       {
         "g": "Vrakhild",
         "meaning": "碎岩＋…之戰婦",
-        "note": "原創詞根 Vrak（碎岩）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Vrak（碎岩）＋陰性後綴 -hild（…之戰婦）",
         "weight": 3
       },
       {
         "g": "Vrakveig",
         "meaning": "碎岩＋…之力",
-        "note": "原創詞根 Vrak（碎岩）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Vrak（碎岩）＋陰性後綴 -veig（…之力）",
         "weight": 4
       },
       {
         "g": "Vrakrun",
         "meaning": "碎岩＋…之秘紋",
-        "note": "原創詞根 Vrak（碎岩）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Vrak（碎岩）＋陰性後綴 -run（…之秘紋）",
         "weight": 2
       },
       {
         "g": "Vrakgerd",
         "meaning": "碎岩＋…之守護",
-        "note": "原創詞根 Vrak（碎岩）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Vrak（碎岩）＋陰性後綴 -gerd（…之守護）",
         "weight": 3
       },
       {
         "g": "Brontdis",
         "meaning": "雷石＋…之女神",
-        "note": "原創詞根 Bront（雷石）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Bront（雷石）＋陰性後綴 -dis（…之女神）",
         "weight": 4
       },
       {
         "g": "Bronthild",
         "meaning": "雷石＋…之戰婦",
-        "note": "原創詞根 Bront（雷石）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Bront（雷石）＋陰性後綴 -hild（…之戰婦）",
         "weight": 2
       },
       {
         "g": "Brontveig",
         "meaning": "雷石＋…之力",
-        "note": "原創詞根 Bront（雷石）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Bront（雷石）＋陰性後綴 -veig（…之力）",
         "weight": 3
       },
       {
         "g": "Brontrun",
         "meaning": "雷石＋…之秘紋",
-        "note": "原創詞根 Bront（雷石）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Bront（雷石）＋陰性後綴 -run（…之秘紋）",
         "weight": 4
       },
       {
         "g": "Brontgerd",
         "meaning": "雷石＋…之守護",
-        "note": "原創詞根 Bront（雷石）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Bront（雷石）＋陰性後綴 -gerd（…之守護）",
         "weight": 2
       },
       {
         "g": "Marndis",
         "meaning": "礦坑＋…之女神",
-        "note": "原創詞根 Marn（礦坑）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Marn（礦坑）＋陰性後綴 -dis（…之女神）",
         "weight": 3
       },
       {
         "g": "Marnhild",
         "meaning": "礦坑＋…之戰婦",
-        "note": "原創詞根 Marn（礦坑）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Marn（礦坑）＋陰性後綴 -hild（…之戰婦）",
         "weight": 4
       },
       {
         "g": "Marnveig",
         "meaning": "礦坑＋…之力",
-        "note": "原創詞根 Marn（礦坑）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Marn（礦坑）＋陰性後綴 -veig（…之力）",
         "weight": 2
       },
       {
         "g": "Marnrun",
         "meaning": "礦坑＋…之秘紋",
-        "note": "原創詞根 Marn（礦坑）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Marn（礦坑）＋陰性後綴 -run（…之秘紋）",
         "weight": 3
       },
       {
         "g": "Marngerd",
         "meaning": "礦坑＋…之守護",
-        "note": "原創詞根 Marn（礦坑）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Marn（礦坑）＋陰性後綴 -gerd（…之守護）",
         "weight": 4
       },
       {
         "g": "Helkdis",
         "meaning": "熔渣＋…之女神",
-        "note": "原創詞根 Helk（熔渣）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Helk（熔渣）＋陰性後綴 -dis（…之女神）",
         "weight": 2
       },
       {
         "g": "Helkhild",
         "meaning": "熔渣＋…之戰婦",
-        "note": "原創詞根 Helk（熔渣）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Helk（熔渣）＋陰性後綴 -hild（…之戰婦）",
         "weight": 3
       },
       {
         "g": "Helkveig",
         "meaning": "熔渣＋…之力",
-        "note": "原創詞根 Helk（熔渣）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Helk（熔渣）＋陰性後綴 -veig（…之力）",
         "weight": 4
       },
       {
         "g": "Helkrun",
         "meaning": "熔渣＋…之秘紋",
-        "note": "原創詞根 Helk（熔渣）＋陰性後綴 -run（…之秘紋）",
+        "note": "原創詞根Helk（熔渣）＋陰性後綴 -run（…之秘紋）",
         "weight": 2
       },
       {
         "g": "Helkgerd",
         "meaning": "熔渣＋…之守護",
-        "note": "原創詞根 Helk（熔渣）＋陰性後綴 -gerd（…之守護）",
+        "note": "原創詞根Helk（熔渣）＋陰性後綴 -gerd（…之守護）",
         "weight": 3
       },
       {
         "g": "Stromdis",
         "meaning": "熔流＋…之女神",
-        "note": "原創詞根 Strom（熔流）＋陰性後綴 -dis（…之女神）",
+        "note": "原創詞根Strom（熔流）＋陰性後綴 -dis（…之女神）",
         "weight": 4
       },
       {
         "g": "Stromhild",
         "meaning": "熔流＋…之戰婦",
-        "note": "原創詞根 Strom（熔流）＋陰性後綴 -hild（…之戰婦）",
+        "note": "原創詞根Strom（熔流）＋陰性後綴 -hild（…之戰婦）",
         "weight": 2
       },
       {
         "g": "Stromveig",
         "meaning": "熔流＋…之力",
-        "note": "原創詞根 Strom（熔流）＋陰性後綴 -veig（…之力）",
+        "note": "原創詞根Strom（熔流）＋陰性後綴 -veig（…之力）",
         "weight": 3
       }
     ],
@@ -1286,7 +1286,7 @@
       {
         "g": "Kazgrun",
         "meaning": "礦脈＋地底",
-        "note": "雙詞根直接複合，不接陰陽性後綴，仿 dvergatal 無性別標記名風格",
+        "note": "雙詞根直接複合，不接陰陽性後綴，仿dvergatal無性別標記名風格",
         "weight": 5
       },
       {

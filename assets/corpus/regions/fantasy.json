@@ -2,7 +2,7 @@
  "h1": "奇幻名字產生器",
  "short": "奇幻",
  "title": "奇幻名字產生器｜角色姓名產生器",
- "description": "奇幻名字產生器，原創角色命名工具，人類、精靈、矮人、獸人、半身人，依構詞法原創、附涵義，適合 TRPG 跑團和架空奇幻世界觀角色取名。",
+ "description": "奇幻名字產生器，原創角色命名工具，人類、精靈、矮人、獸人、半身人，依構詞法原創、附涵義，適合TRPG跑團和架空奇幻世界觀角色取名。",
  "intro": "人類、精靈、矮人、獸人、半身人，依構詞法原創、附涵義，命名風格部分參考托爾金和喬治．馬丁（譚光磊譯本）。",
  "packs": [
   "fantasy-human",
@@ -11,63 +11,61 @@
   "fantasy-orc",
   "fantasy-halfling"
  ],
- "pack_label": "種族",
- "splittable": true,
- "build_mode": true,
- "tts": {
-  "lang": "en-US"
+ "client": {
+  "splittable": true,
+  "translit": true,
+  "pack_label": "種族",
+  "build_rules": {
+   "max_len": 28,
+   "given_merge": 24,
+   "custom_max": 12,
+   "unit": "字母",
+   "search_reading": false,
+   "facets": [
+    "era",
+    "gender",
+    "kind"
+   ]
+  },
+  "tts": {
+   "lang": "en-US"
+  }
  },
- "build_rules": {
-  "max_len": 28,
-  "given_merge": 24,
-  "custom_max": 12,
-  "unit": "字母",
-  "search_reading": false,
-  "facets": [
-   "era",
-   "gender",
-   "kind"
-  ]
+ "build_mode": true,
+ "search_script": {
+  "name": "拉丁字母"
  },
  "sources": [
   {
-   "name": "19 世紀英式鄉村花卉、香草和姓氏構詞慣例（一般英語詞源常識，非特定受版權作品）",
+   "name": "《詩體埃達》（Poetic Edda）〈女先知的預言〉（Völuspá）附錄矮人名錄dvergatal（通行英譯本、學術譯本）",
+   "url": "https://www.sacred-texts.com/neu/poe/index.htm",
+   "license_note": "原始古諾斯語詩歌和其中之人名清單屬公有領域文獻，非受版權保護之創作；本語料包僅摘取名錄中未被後世特定受版權作品角色化之名字",
+   "kind": "book"
+  },
+  {
+   "name": "本站作者綜整19世紀英式鄉村花卉、香草和姓氏構詞慣例（一般英語詞源常識，非特定受版權作品）",
    "url": "",
    "license_note": "花草、食物、地貌詞彙屬一般英語公共詞彙，非受版權保護之創作內容"
   },
   {
-   "name": "J.R.R. Tolkien 精靈語構詞研究（學術二手文獻，僅供音韻風格歸納，不摘錄其專有詞彙）",
+   "name": "本站作者綜整J.R.R. Tolkien精靈語構詞的學術二手研究（只歸納音韻風格，不摘錄專有詞彙）",
    "url": "",
    "license_note": "僅參考其構詞規律（音位、詞綴系統）之學術分析作為風格依據，未收錄任何原文詞彙或角色專有名"
   },
   {
-   "name": "《詩體埃達》（Poetic Edda）〈女先知的預言〉（Völuspá）附錄矮人名錄 dvergatal，通行英譯／學術譯本",
-   "url": "https://www.sacred-texts.com/neu/poe/index.htm",
-   "license_note": "原始古諾斯語詩歌和其中之人名清單屬公有領域文獻，非受版權保護之創作；本包僅摘取名錄中未被後世特定受版權作品角色化之名字"
-  },
-  {
-   "name": "主流奇幻 TRPG（D&D 5e 等）「半身人／哈比人型種族」命名慣例之公開玩家整理",
+   "name": "本站作者綜整主流奇幻TRPG（D&D 5e等）角色命名和獸人語音韻慣例，含半身人、哈比人型種族（取材玩家和設計者的公開討論）",
    "url": "",
-   "license_note": "僅參考其命名結構慣例（暱稱尾、複合意象姓氏），未收錄任何官方或原著角色專有名字"
+   "license_note": "僅參考一般角色命名的音節長度和命名結構，獸人語的音節長度、子音密度等音韻慣例，和半身人、哈比人型種族的命名結構慣例（暱稱尾、複合意象姓氏），未收錄任何官方或原著角色專有名字"
   },
   {
-   "name": "主流奇幻 TRPG（D&D 5e 等）「獸人語」音韻慣例之公開玩家／設計者討論整理",
-   "url": "",
-   "license_note": "僅參考音節長度、子音密度等風格慣例，未收錄任何官方角色專有名字"
-  },
-  {
-   "name": "主流奇幻 TRPG（D&D 5e 等）角色命名慣例之公開玩家整理",
-   "url": "",
-   "license_note": "僅參考音節長度和命名結構慣例，未收錄任何官方角色專有名字"
-  },
-  {
-   "name": "古諾斯語人名構詞學術研究（子音叢和詞綴系統），僅供音韻風格歸納",
+   "name": "本站作者綜整古諾斯語人名構詞的學術研究（子音叢和詞綴系統，只歸納音韻風格）",
    "url": "",
    "license_note": "僅參考其音韻規律作為風格依據，未摘錄任何受版權文本內容"
   },
   {
    "name": "喬治．馬丁《冰與火之歌》命名風格，中文譯名用字參考譚光磊（灰鷹）譯本",
-   "license_note": "人類分包的命名手法和中文譯名用字之風格參考，名字皆為本站原創，非收錄原著專有名字。"
+   "license_note": "人類語料包的命名手法和中文譯名用字之風格參考，名字皆為本站原創，非收錄原著專有名字。",
+   "kind": "work"
   }
  ]
 }

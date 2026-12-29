@@ -2,11 +2,11 @@
  "id": "fantasy-orc",
  "region": "奇幻",
  "era": "獸人",
- "label": "奇幻‧獸人／半獸人",
- "note": "適用於高奇幻／TRPG 場景的獸人（含半獸人）角色命名，全數為原創構詞組合。",
- "corpus_note": "音韻風格參考主流奇幻作品對「獸人語」的一貫塑造規律：短促喉音和塞音密集（k、g、th、gr、kr、zh 等）、單音節詞根為主、避免流音和開放母音，予人粗獷、兇悍、非人化的聽感。語意場集中於「戰鬥」「傷害」「野性生物」「地形」等具體意象，鮮少抽象詞根，反映部落口語文化而非典雅書面語。全部詞根和最終名字均為本包原創組合，未收錄任何既有奇幻作品（如 D&D 官方設定、《魔戒》半獸人）之角色專有名字，並已核對常見獸人角色名稱清單排除巧合重複。氏族名沿用同一意象系統（身體特徵／戰鬥意象複合詞，如「血牙」「碎顱」），同為原創。",
+ "label": "奇幻・獸人／半獸人",
+ "note": "適用於高奇幻／TRPG場景的獸人（含半獸人）角色命名，全數為原創構詞組合。",
+ "corpus_note": "音韻風格參考主流奇幻作品對「獸人語」的一貫塑造規律：短促喉音和塞音密集（k、g、th、gr、kr、zh等）、單音節詞根為主、避免流音和開放母音，予人粗獷、兇悍、非人化的聽感。語意場集中於「戰鬥」「傷害」「野性生物」「地形」等具體意象，鮮少抽象詞根，反映部落口語文化而非典雅書面語。全部詞根和最終名字均為本包原創組合，未收錄任何既有奇幻作品（如D&D官方設定、《魔戒》半獸人）之角色專有名字，並已核對常見獸人角色名稱清單排除巧合重複。氏族名沿用同一意象系統（身體特徵／戰鬥意象複合詞，如「血牙」「碎顱」），同為原創。",
  "license": "https://creativecommons.org/licenses/by/4.0/",
- "license_note": "語料整理自公開統計和文獻，本站的涵義標注、時代分包和編輯著作採 CC BY 4.0 授權，引用請註明出處。",
+ "license_note": "語料整理自公開統計和文獻，本站的涵義標注、時代分包和編輯著作採CC BY 4.0授權，引用請註明出處。",
  "rules": {
   "naming": {
    "note": "獸人社會以部落／氏族為單位而非個體血緣姓氏，「氏族名」代表所屬部落圖騰或該部落引以為傲的戰績意象，個人需透過戰鬥或狩獵功勳取得使用資格，未立功者僅稱本名。半獸人（人類與獸人混血）常同時保留獸人本名與人類社群給予的稱呼，視所處社群而定。"
@@ -489,229 +489,229 @@
    {
     "g": "Zogash",
     "meaning": "怒火＋…者",
-    "note": "新詞根 Zog（怒火）接陽性後綴 ash，表施動者",
+    "note": "新詞根Zog（怒火）接陽性後綴ash，表施動者",
     "weight": 2
    },
    {
     "g": "Zogub",
     "meaning": "怒火＋…之王／頭領",
-    "note": "新詞根 Zog（怒火）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Zog（怒火）接陽性後綴ub，表頭領尊稱",
     "weight": 3
    },
    {
     "g": "Zogok",
     "meaning": "怒火＋粗獷之稱",
-    "note": "新詞根 Zog（怒火）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Zog（怒火）接陽性後綴ok，表粗獷渾名",
     "weight": 4
    },
    {
     "g": "Zogdur",
     "meaning": "怒火＋…之族",
-    "note": "新詞根 Zog（怒火）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Zog（怒火）接陽性後綴dur，表血族歸屬",
     "weight": 2
    },
    {
     "g": "Khargash",
     "meaning": "鐵蹄＋…者",
-    "note": "新詞根 Kharg（鐵蹄）接陽性後綴 ash，表施動者",
+    "note": "新詞根Kharg（鐵蹄）接陽性後綴ash，表施動者",
     "weight": 3
    },
    {
     "g": "Khargub",
     "meaning": "鐵蹄＋…之王／頭領",
-    "note": "新詞根 Kharg（鐵蹄）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Kharg（鐵蹄）接陽性後綴ub，表頭領尊稱",
     "weight": 4
    },
    {
     "g": "Khargok",
     "meaning": "鐵蹄＋粗獷之稱",
-    "note": "新詞根 Kharg（鐵蹄）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Kharg（鐵蹄）接陽性後綴ok，表粗獷渾名",
     "weight": 2
    },
    {
     "g": "Khargdur",
     "meaning": "鐵蹄＋…之族",
-    "note": "新詞根 Kharg（鐵蹄）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Kharg（鐵蹄）接陽性後綴dur，表血族歸屬",
     "weight": 3
    },
    {
     "g": "Grumash",
     "meaning": "雷鳴＋…者",
-    "note": "新詞根 Grum（雷鳴）接陽性後綴 ash，表施動者",
+    "note": "新詞根Grum（雷鳴）接陽性後綴ash，表施動者",
     "weight": 4
    },
    {
     "g": "Grumub",
     "meaning": "雷鳴＋…之王／頭領",
-    "note": "新詞根 Grum（雷鳴）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Grum（雷鳴）接陽性後綴ub，表頭領尊稱",
     "weight": 2
    },
    {
     "g": "Grumok",
     "meaning": "雷鳴＋粗獷之稱",
-    "note": "新詞根 Grum（雷鳴）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Grum（雷鳴）接陽性後綴ok，表粗獷渾名",
     "weight": 3
    },
    {
     "g": "Grumdur",
     "meaning": "雷鳴＋…之族",
-    "note": "新詞根 Grum（雷鳴）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Grum（雷鳴）接陽性後綴dur，表血族歸屬",
     "weight": 4
    },
    {
     "g": "Snagash",
     "meaning": "鉤爪＋…者",
-    "note": "新詞根 Snag（鉤爪）接陽性後綴 ash，表施動者",
+    "note": "新詞根Snag（鉤爪）接陽性後綴ash，表施動者",
     "weight": 2
    },
    {
     "g": "Snagub",
     "meaning": "鉤爪＋…之王／頭領",
-    "note": "新詞根 Snag（鉤爪）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Snag（鉤爪）接陽性後綴ub，表頭領尊稱",
     "weight": 3
    },
    {
     "g": "Snagok",
     "meaning": "鉤爪＋粗獷之稱",
-    "note": "新詞根 Snag（鉤爪）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Snag（鉤爪）接陽性後綴ok，表粗獷渾名",
     "weight": 4
    },
    {
     "g": "Snagdur",
     "meaning": "鉤爪＋…之族",
-    "note": "新詞根 Snag（鉤爪）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Snag（鉤爪）接陽性後綴dur，表血族歸屬",
     "weight": 2
    },
    {
     "g": "Urkash",
     "meaning": "嚎風＋…者",
-    "note": "新詞根 Urk（嚎風）接陽性後綴 ash，表施動者",
+    "note": "新詞根Urk（嚎風）接陽性後綴ash，表施動者",
     "weight": 3
    },
    {
     "g": "Urkub",
     "meaning": "嚎風＋…之王／頭領",
-    "note": "新詞根 Urk（嚎風）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Urk（嚎風）接陽性後綴ub，表頭領尊稱",
     "weight": 4
    },
    {
     "g": "Urkok",
     "meaning": "嚎風＋粗獷之稱",
-    "note": "新詞根 Urk（嚎風）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Urk（嚎風）接陽性後綴ok，表粗獷渾名",
     "weight": 2
    },
    {
     "g": "Urkdur",
     "meaning": "嚎風＋…之族",
-    "note": "新詞根 Urk（嚎風）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Urk（嚎風）接陽性後綴dur，表血族歸屬",
     "weight": 3
    },
    {
     "g": "Bolgash",
     "meaning": "巨錘＋…者",
-    "note": "新詞根 Bolg（巨錘）接陽性後綴 ash，表施動者",
+    "note": "新詞根Bolg（巨錘）接陽性後綴ash，表施動者",
     "weight": 4
    },
    {
     "g": "Bolgub",
     "meaning": "巨錘＋…之王／頭領",
-    "note": "新詞根 Bolg（巨錘）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Bolg（巨錘）接陽性後綴ub，表頭領尊稱",
     "weight": 2
    },
    {
     "g": "Bolgok",
     "meaning": "巨錘＋粗獷之稱",
-    "note": "新詞根 Bolg（巨錘）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Bolg（巨錘）接陽性後綴ok，表粗獷渾名",
     "weight": 3
    },
    {
     "g": "Bolgdur",
     "meaning": "巨錘＋…之族",
-    "note": "新詞根 Bolg（巨錘）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Bolg（巨錘）接陽性後綴dur，表血族歸屬",
     "weight": 4
    },
    {
     "g": "Trokash",
     "meaning": "裂岩＋…者",
-    "note": "新詞根 Trok（裂岩）接陽性後綴 ash，表施動者",
+    "note": "新詞根Trok（裂岩）接陽性後綴ash，表施動者",
     "weight": 2
    },
    {
     "g": "Trokub",
     "meaning": "裂岩＋…之王／頭領",
-    "note": "新詞根 Trok（裂岩）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Trok（裂岩）接陽性後綴ub，表頭領尊稱",
     "weight": 3
    },
    {
     "g": "Trokok",
     "meaning": "裂岩＋粗獷之稱",
-    "note": "新詞根 Trok（裂岩）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Trok（裂岩）接陽性後綴ok，表粗獷渾名",
     "weight": 4
    },
    {
     "g": "Trokdur",
     "meaning": "裂岩＋…之族",
-    "note": "新詞根 Trok（裂岩）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Trok（裂岩）接陽性後綴dur，表血族歸屬",
     "weight": 2
    },
    {
     "g": "Ghazash",
     "meaning": "戰旗＋…者",
-    "note": "新詞根 Ghaz（戰旗）接陽性後綴 ash，表施動者",
+    "note": "新詞根Ghaz（戰旗）接陽性後綴ash，表施動者",
     "weight": 3
    },
    {
     "g": "Ghazok",
     "meaning": "戰旗＋粗獷之稱",
-    "note": "新詞根 Ghaz（戰旗）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Ghaz（戰旗）接陽性後綴ok，表粗獷渾名",
     "weight": 4
    },
    {
     "g": "Ghazdur",
     "meaning": "戰旗＋…之族",
-    "note": "新詞根 Ghaz（戰旗）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Ghaz（戰旗）接陽性後綴dur，表血族歸屬",
     "weight": 2
    },
    {
     "g": "Drogash",
     "meaning": "猛襲＋…者",
-    "note": "新詞根 Drog（猛襲）接陽性後綴 ash，表施動者",
+    "note": "新詞根Drog（猛襲）接陽性後綴ash，表施動者",
     "weight": 3
    },
    {
     "g": "Drogub",
     "meaning": "猛襲＋…之王／頭領",
-    "note": "新詞根 Drog（猛襲）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Drog（猛襲）接陽性後綴ub，表頭領尊稱",
     "weight": 4
    },
    {
     "g": "Drogok",
     "meaning": "猛襲＋粗獷之稱",
-    "note": "新詞根 Drog（猛襲）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Drog（猛襲）接陽性後綴ok，表粗獷渾名",
     "weight": 2
    },
    {
     "g": "Drogdur",
     "meaning": "猛襲＋…之族",
-    "note": "新詞根 Drog（猛襲）接陽性後綴 dur，表血族歸屬",
+    "note": "新詞根Drog（猛襲）接陽性後綴dur，表血族歸屬",
     "weight": 3
    },
    {
     "g": "Narkash",
     "meaning": "毒牙＋…者",
-    "note": "新詞根 Nark（毒牙）接陽性後綴 ash，表施動者",
+    "note": "新詞根Nark（毒牙）接陽性後綴ash，表施動者",
     "weight": 4
    },
    {
     "g": "Narkub",
     "meaning": "毒牙＋…之王／頭領",
-    "note": "新詞根 Nark（毒牙）接陽性後綴 ub，表頭領尊稱",
+    "note": "新詞根Nark（毒牙）接陽性後綴ub，表頭領尊稱",
     "weight": 2
    },
    {
     "g": "Narkok",
     "meaning": "毒牙＋粗獷之稱",
-    "note": "新詞根 Nark（毒牙）接陽性後綴 ok，表粗獷渾名",
+    "note": "新詞根Nark（毒牙）接陽性後綴ok，表粗獷渾名",
     "weight": 3
    }
   ],
@@ -1029,229 +1029,229 @@
    {
     "g": "Zogka",
     "meaning": "怒火＋…女",
-    "note": "新詞根 Zog（怒火）接陰性後綴 ka，表女性名",
+    "note": "新詞根Zog（怒火）接陰性後綴ka，表女性名",
     "weight": 2
    },
    {
     "g": "Zogsha",
     "meaning": "怒火＋…之母／女首領",
-    "note": "新詞根 Zog（怒火）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Zog（怒火）接陰性後綴sha，表女首領尊稱",
     "weight": 3
    },
    {
     "g": "Zogga",
     "meaning": "怒火＋堅毅之女",
-    "note": "新詞根 Zog（怒火）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Zog（怒火）接陰性後綴ga，表堅毅女性",
     "weight": 4
    },
    {
     "g": "Zogna",
     "meaning": "怒火＋…女獸",
-    "note": "新詞根 Zog（怒火）接陰性後綴 na，表野性女名",
+    "note": "新詞根Zog（怒火）接陰性後綴na，表野性女名",
     "weight": 2
    },
    {
     "g": "Khargka",
     "meaning": "鐵蹄＋…女",
-    "note": "新詞根 Kharg（鐵蹄）接陰性後綴 ka，表女性名",
+    "note": "新詞根Kharg（鐵蹄）接陰性後綴ka，表女性名",
     "weight": 3
    },
    {
     "g": "Khargsha",
     "meaning": "鐵蹄＋…之母／女首領",
-    "note": "新詞根 Kharg（鐵蹄）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Kharg（鐵蹄）接陰性後綴sha，表女首領尊稱",
     "weight": 4
    },
    {
     "g": "Khargga",
     "meaning": "鐵蹄＋堅毅之女",
-    "note": "新詞根 Kharg（鐵蹄）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Kharg（鐵蹄）接陰性後綴ga，表堅毅女性",
     "weight": 2
    },
    {
     "g": "Khargna",
     "meaning": "鐵蹄＋…女獸",
-    "note": "新詞根 Kharg（鐵蹄）接陰性後綴 na，表野性女名",
+    "note": "新詞根Kharg（鐵蹄）接陰性後綴na，表野性女名",
     "weight": 3
    },
    {
     "g": "Grumka",
     "meaning": "雷鳴＋…女",
-    "note": "新詞根 Grum（雷鳴）接陰性後綴 ka，表女性名",
+    "note": "新詞根Grum（雷鳴）接陰性後綴ka，表女性名",
     "weight": 4
    },
    {
     "g": "Grumsha",
     "meaning": "雷鳴＋…之母／女首領",
-    "note": "新詞根 Grum（雷鳴）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Grum（雷鳴）接陰性後綴sha，表女首領尊稱",
     "weight": 2
    },
    {
     "g": "Grumga",
     "meaning": "雷鳴＋堅毅之女",
-    "note": "新詞根 Grum（雷鳴）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Grum（雷鳴）接陰性後綴ga，表堅毅女性",
     "weight": 3
    },
    {
     "g": "Grumna",
     "meaning": "雷鳴＋…女獸",
-    "note": "新詞根 Grum（雷鳴）接陰性後綴 na，表野性女名",
+    "note": "新詞根Grum（雷鳴）接陰性後綴na，表野性女名",
     "weight": 4
    },
    {
     "g": "Snagka",
     "meaning": "鉤爪＋…女",
-    "note": "新詞根 Snag（鉤爪）接陰性後綴 ka，表女性名",
+    "note": "新詞根Snag（鉤爪）接陰性後綴ka，表女性名",
     "weight": 2
    },
    {
     "g": "Snagsha",
     "meaning": "鉤爪＋…之母／女首領",
-    "note": "新詞根 Snag（鉤爪）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Snag（鉤爪）接陰性後綴sha，表女首領尊稱",
     "weight": 3
    },
    {
     "g": "Snagga",
     "meaning": "鉤爪＋堅毅之女",
-    "note": "新詞根 Snag（鉤爪）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Snag（鉤爪）接陰性後綴ga，表堅毅女性",
     "weight": 4
    },
    {
     "g": "Snagna",
     "meaning": "鉤爪＋…女獸",
-    "note": "新詞根 Snag（鉤爪）接陰性後綴 na，表野性女名",
+    "note": "新詞根Snag（鉤爪）接陰性後綴na，表野性女名",
     "weight": 2
    },
    {
     "g": "Urkka",
     "meaning": "嚎風＋…女",
-    "note": "新詞根 Urk（嚎風）接陰性後綴 ka，表女性名",
+    "note": "新詞根Urk（嚎風）接陰性後綴ka，表女性名",
     "weight": 3
    },
    {
     "g": "Urksha",
     "meaning": "嚎風＋…之母／女首領",
-    "note": "新詞根 Urk（嚎風）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Urk（嚎風）接陰性後綴sha，表女首領尊稱",
     "weight": 4
    },
    {
     "g": "Urkga",
     "meaning": "嚎風＋堅毅之女",
-    "note": "新詞根 Urk（嚎風）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Urk（嚎風）接陰性後綴ga，表堅毅女性",
     "weight": 2
    },
    {
     "g": "Urkna",
     "meaning": "嚎風＋…女獸",
-    "note": "新詞根 Urk（嚎風）接陰性後綴 na，表野性女名",
+    "note": "新詞根Urk（嚎風）接陰性後綴na，表野性女名",
     "weight": 3
    },
    {
     "g": "Bolgka",
     "meaning": "巨錘＋…女",
-    "note": "新詞根 Bolg（巨錘）接陰性後綴 ka，表女性名",
+    "note": "新詞根Bolg（巨錘）接陰性後綴ka，表女性名",
     "weight": 4
    },
    {
     "g": "Bolgsha",
     "meaning": "巨錘＋…之母／女首領",
-    "note": "新詞根 Bolg（巨錘）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Bolg（巨錘）接陰性後綴sha，表女首領尊稱",
     "weight": 2
    },
    {
     "g": "Bolgga",
     "meaning": "巨錘＋堅毅之女",
-    "note": "新詞根 Bolg（巨錘）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Bolg（巨錘）接陰性後綴ga，表堅毅女性",
     "weight": 3
    },
    {
     "g": "Bolgna",
     "meaning": "巨錘＋…女獸",
-    "note": "新詞根 Bolg（巨錘）接陰性後綴 na，表野性女名",
+    "note": "新詞根Bolg（巨錘）接陰性後綴na，表野性女名",
     "weight": 4
    },
    {
     "g": "Trokka",
     "meaning": "裂岩＋…女",
-    "note": "新詞根 Trok（裂岩）接陰性後綴 ka，表女性名",
+    "note": "新詞根Trok（裂岩）接陰性後綴ka，表女性名",
     "weight": 2
    },
    {
     "g": "Troksha",
     "meaning": "裂岩＋…之母／女首領",
-    "note": "新詞根 Trok（裂岩）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Trok（裂岩）接陰性後綴sha，表女首領尊稱",
     "weight": 3
    },
    {
     "g": "Trokga",
     "meaning": "裂岩＋堅毅之女",
-    "note": "新詞根 Trok（裂岩）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Trok（裂岩）接陰性後綴ga，表堅毅女性",
     "weight": 4
    },
    {
     "g": "Trokna",
     "meaning": "裂岩＋…女獸",
-    "note": "新詞根 Trok（裂岩）接陰性後綴 na，表野性女名",
+    "note": "新詞根Trok（裂岩）接陰性後綴na，表野性女名",
     "weight": 2
    },
    {
     "g": "Ghazka",
     "meaning": "戰旗＋…女",
-    "note": "新詞根 Ghaz（戰旗）接陰性後綴 ka，表女性名",
+    "note": "新詞根Ghaz（戰旗）接陰性後綴ka，表女性名",
     "weight": 3
    },
    {
     "g": "Ghazsha",
     "meaning": "戰旗＋…之母／女首領",
-    "note": "新詞根 Ghaz（戰旗）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Ghaz（戰旗）接陰性後綴sha，表女首領尊稱",
     "weight": 4
    },
    {
     "g": "Ghazna",
     "meaning": "戰旗＋…女獸",
-    "note": "新詞根 Ghaz（戰旗）接陰性後綴 na，表野性女名",
+    "note": "新詞根Ghaz（戰旗）接陰性後綴na，表野性女名",
     "weight": 2
    },
    {
     "g": "Drogka",
     "meaning": "猛襲＋…女",
-    "note": "新詞根 Drog（猛襲）接陰性後綴 ka，表女性名",
+    "note": "新詞根Drog（猛襲）接陰性後綴ka，表女性名",
     "weight": 3
    },
    {
     "g": "Drogsha",
     "meaning": "猛襲＋…之母／女首領",
-    "note": "新詞根 Drog（猛襲）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Drog（猛襲）接陰性後綴sha，表女首領尊稱",
     "weight": 4
    },
    {
     "g": "Drogga",
     "meaning": "猛襲＋堅毅之女",
-    "note": "新詞根 Drog（猛襲）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Drog（猛襲）接陰性後綴ga，表堅毅女性",
     "weight": 2
    },
    {
     "g": "Drogna",
     "meaning": "猛襲＋…女獸",
-    "note": "新詞根 Drog（猛襲）接陰性後綴 na，表野性女名",
+    "note": "新詞根Drog（猛襲）接陰性後綴na，表野性女名",
     "weight": 3
    },
    {
     "g": "Narkka",
     "meaning": "毒牙＋…女",
-    "note": "新詞根 Nark（毒牙）接陰性後綴 ka，表女性名",
+    "note": "新詞根Nark（毒牙）接陰性後綴ka，表女性名",
     "weight": 4
    },
    {
     "g": "Narksha",
     "meaning": "毒牙＋…之母／女首領",
-    "note": "新詞根 Nark（毒牙）接陰性後綴 sha，表女首領尊稱",
+    "note": "新詞根Nark（毒牙）接陰性後綴sha，表女首領尊稱",
     "weight": 2
    },
    {
     "g": "Narkga",
     "meaning": "毒牙＋堅毅之女",
-    "note": "新詞根 Nark（毒牙）接陰性後綴 ga，表堅毅女性",
+    "note": "新詞根Nark（毒牙）接陰性後綴ga，表堅毅女性",
     "weight": 3
    }
   ],
