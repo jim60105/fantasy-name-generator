@@ -1,45 +1,43 @@
-# Fantasy Name Generator
+# 奇幻角色姓名產生器
 
-**English** · [正體中文](README.zh.md)
+這套技能協助 AI 助手用臺灣正體中文替奇幻角色取名。助手會列出幾組候選姓名，附上原文拼法，並說明每組姓名為何適合角色的身世或經歷。
 
-Fantasy Name Generator helps an AI assistant suggest fantasy character names in Traditional Chinese as used in Taiwan. Each suggestion pairs the Chinese name with its original spelling and explains how the name fits the character.
+## 如何挑選姓名
 
-## Choosing a name
+[Python 產生器](scripts/namegen.py) 從五個族群的語料中抽選姓名。語料收錄 174 筆姓氏和 1,100 筆名字。程式會分別查出姓與名的中文譯法和涵義，省去逐筆查考詞源、推敲譯名的工夫。
 
-The [Python generator](scripts/namegen.py) draws from 174 surnames and 1,100 given names across five naming traditions. It looks up the Chinese rendering and meaning of each part, so there’s no need to work out a transliteration or look up the roots of each candidate separately.
+助手會依照[技能指引](SKILL.md)，從程式產生的姓名中挑出符合角色背景的選項。以獸人為例，程式每次都會配上姓氏，但獸人必須在戰鬥或狩獵中立功才有資格使用氏族名。若角色尚未立功，助手就會建議只用本名。
 
-The assistant follows the [skill’s naming guidance](SKILL.md) to narrow the results to a shortlist. For example, the generator always supplies a surname, but orcs and beastfolk earn the right to use a clan name through combat or hunting. Until then, the assistant recommends the given name alone.
+## 產生器的運作方式
 
-## How the generator works
+即使讓程式隨機挑選族群，同一批姓名也都取自同一族群的語料。這樣就能替同一名角色挑選風格一致的名字。若隊伍裡有人類、精靈、矮人、獸人和半身人，就得按族群分批產生姓名。
 
-Each batch draws from one naming tradition, even when the generator chooses it at random. This keeps the alternatives consistent for a single character. A party with humans, elves, dwarves, orcs and halflings needs a separate run for each group.
+程式預設會列出姓名的涵義和命名慣例。若只需要中文姓名，可以選用純文字格式，每行列出一組姓名。製作遊戲資料時，可以選用 JSON 格式，分別儲存姓與名的原文拼法和中文譯名。
 
-The default output includes the meanings and naming conventions. Plain text gives one Chinese name per line. For game data, JSON keeps the original spelling and Chinese rendering of each part in separate fields.
+產生器使用隨附的語料，可離線執行。只要 Python、程式與語料的版本不變，助手就能用相同的亂數種子和參數重現整批結果。
 
-The generator runs offline with a fixed copy of the corpus. To reproduce a batch, the assistant can reuse the same random seed and arguments with the same versions of Python, the script and the corpus.
+同一批裡若有姓名重複，程式會重新抽選，但重試次數達到上限後仍可能出現同名的情形。由於程式不會讀取角色名單，若有現成的名單，助手還會逐一比對候選姓名，以免撞名。
 
-The generator redraws duplicate names within a batch, but duplicates can remain once it reaches the retry limit. Since the script does not read the cast list, the assistant also checks the shortlist against existing characters when that list is available.
+## 安裝方式
 
-## Installation
-
-The generator requires Python 3.8 or later and uses only the standard library. Run this command in the target project to install the skill:
+產生器需要 Python 3.8 以上版本，只用到標準函式庫。在目標專案中執行下列指令即可安裝技能：
 
 ```sh
 npx skills add jim60105/fantasy-name-generator
 ```
 
-Add `-g` to install at the user level for use across projects:
+若要安裝到使用者層級，讓同一帳號下的專案共用這套技能，請加上 `-g`：
 
 ```sh
 npx skills add jim60105/fantasy-name-generator -g
 ```
 
-## License
+## 授權條款
 
-Copyright © 2026 Jim Chen.
+著作權 © 2026 Jim Chen。
 
-Permission is granted to copy, distribute and/or modify the Fantasy Name Generator skill instructions and accompanying documentation under the terms of the [GNU Free Documentation License](LICENSE), Version 1.3 or any later version published by the Free Software Foundation (`GFDL-1.3-or-later`), with no Invariant Sections, no Front-Cover Texts, and no Back-Cover Texts.
+任何人均可依照自由軟體基金會發布的 [GNU 自由文件授權條款](LICENSE) 第 1.3 版或後續版本（`GFDL-1.3-or-later`），複製、散布或修改本技能的指引與隨附文件。本專案未指定不可變更的章節，也未指定封面或封底必須刊載的文字。
 
-The Python generator uses the [GNU General Public License](scripts/COPYING), version 3 or later (`GPL-3.0-or-later`).
+Python 產生器採用 [GNU 通用公眾授權條款](scripts/COPYING) 第 3 版或後續版本（`GPL-3.0-or-later`）。
 
-弄墨 Inknomu compiled the corpus and licenses its meaning annotations, grouping into packs and editorial work under Creative Commons Attribution 4.0 International (`CC-BY-4.0`). When publishing or adapting this material, credit the creator, include the source and license links, and indicate any changes. The [corpus notice](assets/corpus/THIRD_PARTY_NOTICES.md) lists the links and upstream sources.
+弄墨 Inknomu 整理了隨附的語料，其中的涵義標註、分組與編輯著作採用創用 CC 姓名標示 4.0 國際授權條款（`CC-BY-4.0`）。發布或改作這些內容時，請標示作者，附上來源與授權條款的連結，並註明修改之處。[語料授權聲明](assets/corpus/THIRD_PARTY_NOTICES.md) 列出了相關連結及上游資料來源。
