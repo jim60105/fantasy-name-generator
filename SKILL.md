@@ -61,9 +61,12 @@ convention when deciding which parts to present.
 2. Check for repeated display names after any edits and against the existing cast. The generator retries collisions within a batch until it reaches a retry limit. `--allow-duplicates` skips that filter.
 3. Present a shortlist with the original spelling beside each zh-TW name. Explain which meaning or custom supports each choice and let the user choose.
 
-Before writing files, read [project integration](references/project-files.md)
-for runtime boundaries and author details. When publishing or adapting corpus
-material, credit 弄墨 Inknomu under CC BY 4.0 as described in the
-[corpus notice](assets/corpus/THIRD_PARTY_NOTICES.md). If the generator reports
-a corpus error, check the installed [corpus](assets/corpus/) and restore missing
-files from the same skill version. Never fetch the corpus from the website.
+Before saving names as game data, check the project's schema and playable
+races. Generate names during authoring so the game can run without the skill.
+
+When publishing or adapting corpus material, credit 弄墨 Inknomu under
+CC BY 4.0 as described in the [corpus notice](assets/corpus/THIRD_PARTY_NOTICES.md).
+
+If the generator reports a corpus error, check the installed [corpus](assets/corpus/)
+and restore missing files from the same skill version. Never fetch the corpus
+from the website.
